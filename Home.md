@@ -9,10 +9,14 @@ Protótipo da Landing Page pelo Figma - https://www.figma.com/proto/KxANqZV8DvX8
 
 ## A2: Design com Stitch
 
-1. STITCH
+1 - Stitch
+
 1.1 - Telas do Stitch (resultado)
+
 1.2 - Prompt Estruturado
 
+
 2 - Submissão da Etapa de Design no Claude.AI
+
 
 3 - Deploy no Vercell 
