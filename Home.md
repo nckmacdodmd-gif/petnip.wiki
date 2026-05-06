@@ -1,21 +1,22 @@
 Bem-vindo ao Wiki da Petnip! Aqui, estão reunidas as entregas que foram solicitadas na disciplina de Criação de Websites.
 
-# Entregas principais
+# 🗂️ Entregas principais
 
 Apresentação de Planejamento de Projeto (P1) - https://drive.google.com/file/d/1TzNHSxPmaozYSEptg-tKpld7jmknGZR5/view?usp=sharing
 
 Protótipo da Landing Page pelo Figma - https://www.figma.com/proto/KxANqZV8DvX8LghuKSFV1c/Petnip?node-id=10-6&p=f&t=ZRgy58WkvKsIpspu-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1
 
+***
 
 ## A2: Design com Stitch
 
-1 - Stitch
+**1 - Stitch**
 
-1.1 - Telas do Stitch (resultado): https://stitch.withgoogle.com/projects/4848159421609924695
+1.1 - Telas do Stitch (resultado):
 
+https://stitch.withgoogle.com/projects/4848159421609924695
 
-
-1.2 - Prompt Estruturado
+1.2 - Prompt Estruturado:
 
 ["Petnip" é um projeto que venho desenvolvendo ao longo das minhas disciplinas da minha graduação em Design de Mídias: é uma plataforma digital projetada para facilitar e humanizar o processo de adoção e apoio a animais em situação de vulnerabilidade. Seu propósito é conectar, de forma prática e segura, ONGs e protetores a uma comunidade de usuários dispostos a ajudar. Por meio do aplicativo, os usuários podem encontrar seu novo melhor amigo explorando perfis detalhados por localização, porte e idade, ou podem optar por transformar uma vida através do apadrinhamento, contribuindo com alimentos, vacinas e cuidados essenciais.
 
@@ -34,8 +35,6 @@ Preto: #000000
 
 Quanto às fontes tipográficas, se possível, para títulos utilize a Nunito. Para textos, Poppins."]
 
+**2 - Submissão da Etapa de Design no Claude.AI**
 
-2 - Submissão da Etapa de Design no Claude.AI
-
-
-3 - Deploy no Vercell 
+**3 - Deploy no Vercell** 
