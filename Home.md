@@ -37,4 +37,7 @@ Quanto às fontes tipográficas, se possível, para títulos utilize a Nunito. P
 
 **2 - Submissão da Etapa de Design no Claude.AI**
 
+https://claude.ai/share/a48f177c-dd14-4139-b720-9eeaa2203192
+
+
 **3 - Deploy no Vercell** 
