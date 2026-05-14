@@ -8,7 +8,7 @@ Protótipo da Landing Page pelo Figma - https://www.figma.com/proto/KxANqZV8DvX8
 
 ***
 
-## A2
+## 📝 A2
 
 ### Design com Stitch
 
