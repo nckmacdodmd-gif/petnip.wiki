@@ -54,6 +54,8 @@ https://petnip.vercel.app/
 
 1.1 - Telas do Base44 (resultado):
 
+https://pet-nip-love.base44.app
+
 1.2 - Prompt Estruturado:
 
 ["Petnip" é um projeto que venho desenvolvendo ao longo das minhas disciplinas da minha graduação em Design de Mídias: é uma plataforma digital projetada para facilitar e humanizar o processo de adoção e apoio a animais em situação de vulnerabilidade. Seu propósito é conectar, de forma prática e segura, ONGs e protetores a uma comunidade de usuários dispostos a ajudar. Por meio do aplicativo, os usuários podem encontrar seu novo melhor amigo explorando perfis detalhados por localização, porte e idade, ou podem optar por transformar uma vida através do apadrinhamento, contribuindo com alimentos, vacinas e cuidados essenciais.
