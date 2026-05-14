@@ -8,9 +8,9 @@ Protótipo da Landing Page pelo Figma - https://www.figma.com/proto/KxANqZV8DvX8
 
 ***
 
-## 📝 A2
+# 📝 A2
 
-### Design com Stitch
+## Design com Stitch
 
 **1 - Stitch**
 
@@ -48,7 +48,7 @@ https://petnip.vercel.app/
 
 ***
 
-### Design com Base.44
+## Design com Base.44
 
 **1. Base44**
 
