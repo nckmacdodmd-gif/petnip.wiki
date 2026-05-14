@@ -1,6 +1,6 @@
 # 📝 A2
 
-Aqui estão reunidas as atividade pedidas em sala de aula, para explorar opções de desenvolvimento do site com uso de IA.
+Aqui estão reunidas as atividade realizadas em sala de aula, sob o objetivo de explorar opções de desenvolvimento do site com uso de IA.
 
 
 ## Design com Stitch
@@ -43,7 +43,7 @@ https://petnip.vercel.app/
 
 ## Design com Base.44
 
-Observação: Como o próprio Base.44 já publica o site, eu pulei a etapa de upar os arquivos no GitHub e fazer o deploy no Vercell, uma vez que esse exercício é somente para explorar essa ia. Ademais, segue o resultado abaixo.
+Observação: Como o próprio Base.44 já publica o site, eu pulei a etapa de upar os arquivos no GitHub e fazer o deploy no Vercell; segue o resultado abaixo.
 
 **1. Base44**
 
