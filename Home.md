@@ -8,7 +8,9 @@ Protótipo da Landing Page pelo Figma - https://www.figma.com/proto/KxANqZV8DvX8
 
 ***
 
-## A2: Design com Stitch
+## A2
+
+### Design com Stitch
 
 **1 - Stitch**
 
@@ -43,3 +45,9 @@ https://claude.ai/share/a48f177c-dd14-4139-b720-9eeaa2203192
 **3 - Deploy no Vercell** 
 
 https://petnip.vercel.app/
+
+***
+
+### Design com Base.44
+
+**1. Base44**
