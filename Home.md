@@ -9,4 +9,4 @@ Protótipo da Landing Page pelo Figma - https://www.figma.com/proto/KxANqZV8DvX8
 
 ***
 
-Para as entregas da A2, por favor, vá para  a próxima página. :)
+Para as entregas da A2, por favor, vá para a página de Atividades Complementares. :)
